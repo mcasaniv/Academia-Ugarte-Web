@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Tags -->
+  <title>Tutoriales y Guías | Academia Ugarte</title>
+  <meta name="description" content="Aprende a configurar tus simulacros, repasar con flashcards y estructurar tus archivos JSON para cargar tus propios cursos y preguntas en Academia Ugarte.">
+  <meta name="author" content="Academia Ugarte Team">
+  <meta name="robots" content="index, follow">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="logo.png">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar scrolled" id="app-navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="logo" id="nav-logo">
+        <img src="logo.png" alt="Academia Ugarte Logo">
+        <span>Academia Ugarte</span>
+      </a>
+      
+      <div class="nav-links" id="navbar-links">
+        <a href="index.html#inicio" id="link-inicio">Inicio</a>
+        <a href="index.html#caracteristicas" id="link-caracteristicas">Características</a>
+        <a href="index.html#comparativa" id="link-comparativa">¿Por qué nosotros?</a>
+        <a href="tutoriales.html" class="active" id="link-tutoriales">Tutoriales</a>
+      </div>
+
+      <div class="nav-actions">
+        <!-- Theme Toggle -->
+        <button class="theme-toggle" id="theme-toggle-btn" aria-label="Cambiar tema">
+          <svg class="sun-icon" viewBox="0 0 24 24" stroke="currentColor">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="moon-icon" viewBox="0 0 24 24" stroke="currentColor">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <!-- CTA Button -->
+        <a href="https://mcasaniv.github.io/Academia-Ugarte/" target="_blank" class="btn btn-primary" id="cta-nav-btn">
+          <span>Abrir App</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"></path>
+          </svg>
+        </a>
+
+        <!-- Mobile Menu Button -->
+        <button class="menu-btn" id="mobile-menu-btn" aria-label="Abrir menú">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Tutorials Layout -->
+  <main class="container docs-layout">
+    <div class="docs-grid">
+      
+      <!-- Sidebar Navigation -->
+      <aside class="docs-sidebar">
+        <span class="sidebar-title">Guía de Uso</span>
+        <button class="docs-tab-btn active" data-tab="inicio">
+          <span>🚀 Primeros Pasos</span>
+        </button>
+        <button class="docs-tab-btn" data-tab="simulacros">
+          <span>🎯 Simulacros de Admisión</span>
+        </button>
+        <button class="docs-tab-btn" data-tab="flashcards">
+          <span>🧠 Repaso con Flashcards</span>
+        </button>
+        <button class="docs-tab-btn" data-tab="json">
+          <span>⚙️ Estructura JSON Personalizada</span>
+        </button>
+        <button class="docs-tab-btn" data-tab="katex">
+          <span>📐 Visualizar Fórmulas (KaTeX)</span>
+        </button>
+      </aside>
+
+      <!-- Content Area -->
+      <article class="docs-content">
+        
+        <!-- Tab: Primeros Pasos -->
+        <section class="doc-section active" id="section-inicio">
+          <h2>🚀 Primeros Pasos</h2>
+          <p>Bienvenido al manual oficial de usuario de <strong>Academia Ugarte</strong>. La plataforma ha sido programada pensando en la portabilidad y la máxima concentración del estudiante, sin requerir cuentas registradas ni suscripciones mensuales.</p>
+          
+          <h3>¿Cómo funciona Academia Ugarte?</h3>
+          <p>La aplicación corre localmente en tu navegador web. Al abrir la app por primera vez, utiliza una base de datos local guardada en la memoria del navegador. Si deseas realizar cambios, puedes importar tu propio banco de preguntas en formato JSON desde la barra de menú.</p>
+          
+          <div class="doc-alert doc-alert-info">
+            <div class="alert-title">
+              💡 Recomendación Importante
+            </div>
+            <p>Exporta tu progreso periódicamente en la barra superior. Si borras el historial o la caché de tu navegador, los contadores de preguntas y flashcards resueltas podrían reiniciarse.</p>
+          </div>
+
+          <h3>Características Básicas de la Interfaz</h3>
+          <ul>
+            <li><strong>Práctica Diaria:</strong> Selecciona un curso (por ejemplo, <em>Matemática</em>), una materia (por ejemplo, <em>Álgebra</em>) y un tema específico para responder preguntas paso a paso con explicaciones inmediatas.</li>
+            <li><strong>Flashcards:</strong> Tarjetas didácticas diseñadas para memorización rápida con sistema de calificación para repetición espaciada.</li>
+            <li><strong>Simulacros Ponderados:</strong> Exámenes con tiempo límite que emulan de manera fiel las preguntas distribuidas por especialidades pre-universitarias.</li>
+          </ul>
+        </section>
+
+        <!-- Tab: Simulacros de Admisión -->
+        <section class="doc-section" id="section-simulacros">
+          <h2>🎯 Simulacros de Admisión</h2>
+          <p>La función de <strong>Simulacro de Examen</strong> es uno de los mayores pilares de Academia Ugarte, configurado específicamente para adecuarse a la distribución de ponderación universitaria (como el examen ordinario y Ceprunsa de la UNSA).</p>
+          
+          <h3>Áreas de Evaluación</h3>
+          <p>Al iniciar un simulacro, puedes elegir entre tres áreas principales. Cada área distribuye las preguntas y les asigna una puntuación ponderada diferente, permitiéndote calcular tu puntaje real estimado:</p>
+          
+          <ul>
+            <li><strong>Biomédicas:</strong> Fuerte enfoque en cursos como <em>Biología</em> (9 preguntas con peso alto), <em>Química</em> y <em>Física</em>.</li>
+            <li><strong>Ingenierías:</strong> Foco central en <em>Matemática (Álgebra, Geometría, Aritmética)</em> y <em>Física</em> con el puntaje más alto del temario.</li>
+            <li><strong>Sociales:</strong> Prioriza materias de <em>Letras</em>, incluyendo <em>Historia del Perú, Historia Universal, Geografía, Lenguaje y Literatura</em>.</li>
+          </ul>
+
+          <h3>Pasos para Iniciar un Simulacro</h3>
+          <ol>
+            <li>Ve a la pestaña superior de la aplicación y haz clic en <strong>Práctica</strong>.</li>
+            <li>En la esquina superior derecha, selecciona <strong>Simulacros / Examen</strong>.</li>
+            <li>Elige la configuración de tu área y el tiempo límite en minutos.</li>
+            <li>Responde cada pregunta. Al finalizar, la app te entregará un informe detallado con tu puntaje total ponderado y el tiempo empleado.</li>
+          </ol>
+        </section>
+
+        <!-- Tab: Repaso con Flashcards -->
+        <section class="doc-section" id="section-flashcards">
+          <h2>🧠 Repaso con Flashcards</h2>
+          <p>Las flashcards son herramientas de memorización activa sumamente eficaces para retener información teórica (por ejemplo, conceptos de cívica, gramática o fórmulas de trigonometría).</p>
+          
+          <h3>El Algoritmo de Dificultad</h3>
+          <p>Cuando estudias con flashcards en Academia Ugarte, el sistema te muestra el anverso (pregunta/concepto). Al hacer clic en la tarjeta, se revelará el reverso (explicación/respuesta). Una vez revelada, debes auto-calificarte en base a tu nivel de retención:</p>
+          
+          <ul>
+            <li>🟢 <strong>Fácil (Easy):</strong> Comprendes el concepto a la perfección. La tarjeta se programará para aparecer con menor frecuencia.</li>
+            <li>🟡 <strong>Medio (Medium):</strong> Recordaste el concepto pero te tomó tiempo o dudaste un poco.</li>
+            <li>🔴 <strong>Difícil (Hard):</strong> No recordaste la respuesta. Se te volverá a mostrar pronto en la sesión de repaso para fijar el aprendizaje en tu memoria a largo plazo.</li>
+          </ul>
+
+          <div class="doc-alert doc-alert-info">
+            <div class="alert-title">
+              ⚡ Repetición Espaciada
+            </div>
+            <p>La repetición espaciada es una técnica de aprendizaje donde repasas conceptos en intervalos de tiempo crecientes. Estudia 10 minutos de flashcards todos los días para ver mejores resultados.</p>
+          </div>
+        </section>
+
+        <!-- Tab: Estructura JSON Personalizada -->
+        <section class="doc-section" id="section-json">
+          <h2>⚙️ Estructura JSON Personalizada</h2>
+          <p>Una de las mayores ventajas de Academia Ugarte es que no dependes de un banco de preguntas predefinido. Puedes construir tus propios temarios y cargarlos fácilmente.</p>
+          
+          <h3>Sintaxis y Campos Obligatorios</h3>
+          <p>Tu archivo debe ser un objeto JSON que contenga un arreglo de preguntas <code>"questions"</code> y/o un arreglo de <code>"flashcards"</code>. A continuación, te mostramos la estructura exacta con un ejemplo funcional:</p>
+
+          <div class="code-window">
+            <div class="code-header">
+              <span>db_template.json</span>
+              <button class="copy-code-btn" style="background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.2); padding: 4px 10px; border-radius: 4px; font-size: 0.75rem; color: #fff;">Copiar código</button>
+            </div>
+            <div class="code-body">
+              <pre id="json-template-code" style="max-width: 120px;">{
+  <span class="token-key">"questions"</span>: [
+    {
+      <span class="token-key">"id"</span>: <span class="token-string">"q_math_001"</span>,
+      <span class="token-key">"course"</span>: <span class="token-string">"Matemática"</span>,
+      <span class="token-key">"subject"</span>: <span class="token-string">"Álgebra"</span>,
+      <span class="token-key">"topic"</span>: <span class="token-string">"Leyes de Exponentes"</span>,
+      <span class="token-key">"questionText"</span>: <span class="token-string">"Simplifica la expresión: x^5 * x^3"</span>,
+      <span class="token-key">"options"</span>: [<span class="token-string">"x^15"</span>, <span class="token-string">"x^8"</span>, <span class="token-string">"x^2"</span>, <span class="token-string">"x^5/3"</span>],
+      <span class="token-key">"correctIndex"</span>: <span class="token-number">1</span>,
+      <span class="token-key">"explanation"</span>: <span class="token-string">"Al multiplicar bases iguales, se suman los exponentes: 5 + 3 = 8. Por lo tanto, la respuesta es x^8."</span>
+    }
+  ],
+  <span class="token-key">"flashcards"</span>: [
+    {
+      <span class="token-key">"id"</span>: <span class="token-string">"fc_civic_001"</span>,
+      <span class="token-key">"course"</span>: <span class="token-string">"DPCC"</span>,
+      <span class="token-key">"subject"</span>: <span class="token-string">"Cívica"</span>,
+      <span class="token-key">"front"</span>: <span class="token-string">"¿Qué es la Constitución Política?"</span>,
+      <span class="token-key">"back"</span>: <span class="token-string">"Es la norma suprema del ordenamiento jurídico de un Estado, que organiza los poderes y reconoce los derechos fundamentales."</span>
+    }
+  ]
+}</pre>
+            </div>
+          </div>
+
+          <!-- JSON Live Tester Widget -->
+          <div class="json-tester">
+            <h3>🔍 Validador Interactivo de Esquemas</h3>
+            <p>Escribe o pega tu JSON en el siguiente cuadro de texto para verificar en tiempo real si el formato cumple con los requisitos del motor de Academia Ugarte.</p>
+            <textarea id="json-input" placeholder='Pega tu estructura JSON aquí para comprobar si es correcta antes de cargarla en la aplicación...'></textarea>
+            <button class="btn btn-primary" id="btn-validate-json" style="margin-bottom: 16px;">Validar Formato</button>
+            <div class="validation-output" id="validation-output"></div>
+          </div>
+        </section>
+
+        <!-- Tab: Visualizar Fórmulas (KaTeX) -->
+        <section class="doc-section" id="section-katex">
+          <h2>📐 Visualizar Fórmulas (KaTeX)</h2>
+          <p>Academia Ugarte incorpora la librería <strong>KaTeX</strong> para el renderizado científico en alta velocidad, permitiendo representar fórmulas matemáticas nítidas y legibles en cualquier resolución de pantalla.</p>
+          
+          <h3>Ejemplos de Sintaxis Científica</h3>
+          <p>Cuando construyas tus preguntas de álgebra, geometría, física o química, puedes usar expresiones matemáticas estándar encerradas entre delimitadores específicos. La aplicación interpretará el código automáticamente en pantalla:</p>
+          
+          <ul>
+            <li><strong>Fórmulas en línea (Inline):</strong> Usa un solo símbolo de dólar para fórmulas dentro del texto. Ejemplo: <code>$f(x) = x^2$</code> para mostrar $f(x) = x^2$.</li>
+            <li><strong>Fórmulas en bloque (Block/Display):</strong> Usa doble símbolo de dólar para centrar y resaltar fórmulas complejas en un párrafo exclusivo. Ejemplo: <code>$$x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}$$</code>.</li>
+          </ul>
+
+          <div class="doc-alert doc-alert-warning">
+            <div class="alert-title">
+              ⚠️ Nota de Sintaxis
+            </div>
+            <p>Asegúrate de que la sintaxis LaTeX esté bien escrita. Si abres una llave <code>{</code>, debes cerrarla <code>}</code> correctamente. De lo contrario, KaTeX mostrará un aviso de error indicando la posición exacta del error tipográfico en la pregunta.</p>
+          </div>
+        </section>
+
+      </article>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top: none; padding-top: 0;">
+        <p>&copy; 2026 Academia Ugarte. Todos los derechos reservados.</p>
+        <p><a href="index.html" style="text-decoration: underline;">Volver a la Página Principal</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/tutorials.js"></script>
+</body>
+</html>

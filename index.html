@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Tags -->
+  <title>Academia Ugarte | La plataforma de preparación universitaria definitiva</title>
+  <meta name="description" content="Prepárate con simulacros ponderados por área, flashcards de repetición espaciada y el control total de tus datos sin conexión. Ideal para postulantes, escolares y universitarios.">
+  <meta name="keywords" content="academia ugarte, simulacros unsa, preparacion universitaria, flashcards peru, estudiar gratis unsa, ceprunsa">
+  <meta name="author" content="Academia Ugarte Team">
+  <meta name="robots" content="index, follow">
+  
+  <!-- Open Graph -->
+  <meta property="og:title" content="Academia Ugarte | Plataforma de Preparación Universitaria">
+  <meta property="og:description" content="Supera tus exámenes de ingreso. Simulacros ponderados de Biomédicas, Ingenierías y Sociales, flashcards interactivas y control 100% offline.">
+  <meta property="og:image" content="logo.png">
+  <meta property="og:type" content="website">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="logo.png">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar" id="app-navbar">
+    <div class="container nav-container">
+      <a href="#inicio" class="logo" id="nav-logo">
+        <img src="logo.png" alt="Academia Ugarte Logo">
+        <span>Academia Ugarte</span>
+      </a>
+      
+      <div class="nav-links" id="navbar-links">
+        <a href="#inicio" class="active" id="link-inicio">Inicio</a>
+        <a href="#caracteristicas" id="link-caracteristicas">Características</a>
+        <a href="#comparativa" id="link-comparativa">¿Por qué nosotros?</a>
+        <a href="tutoriales.html" id="link-tutoriales">Tutoriales</a>
+      </div>
+
+      <div class="nav-actions">
+        <!-- Theme Toggle -->
+        <button class="theme-toggle" id="theme-toggle-btn" aria-label="Cambiar tema">
+          <!-- Sun Icon (shown in dark mode) -->
+          <svg class="sun-icon" viewBox="0 0 24 24" stroke="currentColor">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <!-- Moon Icon (shown in light mode) -->
+          <svg class="moon-icon" viewBox="0 0 24 24" stroke="currentColor">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <!-- CTA Button -->
+        <a href="https://mcasaniv.github.io/Academia-Ugarte/" target="_blank" class="btn btn-primary" id="cta-nav-btn">
+          <span>Abrir App</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"></path>
+          </svg>
+        </a>
+
+        <!-- Mobile Menu Button -->
+        <button class="menu-btn" id="mobile-menu-btn" aria-label="Abrir menú">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="inicio">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <span class="section-tag">PREPARACIÓN INTELIGENTE</span>
+        <h1>Domina tu ingreso a la universidad.</h1>
+        <p>Estudia de manera flexible y sin distracciones. Academia Ugarte combina simulacros ponderados reales con flashcards interactivas y control total local de tu progreso. Hecho para potenciar a los estudiantes del mañana.</p>
+        <div class="hero-cta">
+          <a href="https://mcasaniv.github.io/Academia-Ugarte/" target="_blank" class="btn btn-primary btn-lg" id="hero-btn-start">
+            Estudiar Gratis Ahora
+          </a>
+          <a href="tutoriales.html" class="btn btn-secondary btn-lg" id="hero-btn-tutorials">
+            Ver Tutoriales
+          </a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="decor-glow decor-glow-1"></div>
+        <div class="decor-glow decor-glow-2"></div>
+        
+        <!-- App CSS/HTML Mockup -->
+        <div class="mockup-container animate-float">
+          <div class="mockup-header">
+            <div class="mockup-dots">
+              <span class="mockup-dot"></span>
+              <span class="mockup-dot"></span>
+              <span class="mockup-dot"></span>
+            </div>
+            <div class="mockup-address"><a href="https://mcasaniv.github.io/Academia-Ugarte/">Academia-Ugarte</a></div>
+          </div>
+          <div class="mockup-body">
+            <div class="mockup-nav">
+              <div style="display: flex; align-items: center; gap: 6px;">
+                <img src="logo.png" alt="logo" style="width: 16px; height: 16px;">
+                <span>Academia Ugarte</span>
+              </div>
+              <div style="font-size: 0.7rem; opacity: 0.85;">Práctica ✓</div>
+            </div>
+            
+            <!-- Dynamic Flashcard Preview -->
+            <div class="mockup-flashcard" id="hero-flashcard-interactive" title="¡Haz clic para voltear la tarjeta!">
+              <div class="flashcard-side flashcard-front">
+                <span style="font-size: 0.7rem; text-transform: uppercase; font-weight: 800; opacity: 0.7; margin-bottom: 8px;">Área: Raz. Verbal</span>
+                <p style="font-weight: 700; font-size: 0.95rem;">¿Qué es un Antónimo Excluyente?</p>
+                <span style="font-size: 0.65rem; margin-top: 16px; opacity: 0.8;">[Haz clic para revelar]</span>
+              </div>
+              <div class="flashcard-side flashcard-back">
+                <span style="font-size: 0.7rem; text-transform: uppercase; font-weight: 800; opacity: 0.7; margin-bottom: 8px;">Explicación</span>
+                <p style="font-weight: 600; font-size: 0.85rem;">Aquellos cuya negación de uno implica la afirmación del otro (ej. Vida / Muerte).</p>
+              </div>
+            </div>
+
+            <!-- Mini courses grid -->
+            <div class="mockup-courses">
+              <div class="mockup-course-btn">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path>
+                </svg>
+                <span>Matemática</span>
+              </div>
+              <div class="mockup-course-btn">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20M4 19.5A2.5 2.5 0 0 0 6.5 22H20M4 19.5V3a1 1 0 0 1 1-1h15v20H6.5a2.5 2.5 0 0 1-2.5-2.5z"></path>
+                </svg>
+                <span>Comunicación</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Key Features Grid Section -->
+  <section class="section" id="caracteristicas">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">CAPACIDADES DE NIVEL SUPERIOR</span>
+        <h2>Todo lo que necesitas para ingresar.</h2>
+        <p>Una plataforma liviana, rápida y optimizada para el aprendizaje efectivo. Diseñada para darte herramientas que sí funcionan.</p>
+      </div>
+
+      <div class="features-grid">
+        <!-- Feature 1 -->
+        <div class="feature-card">
+          <div class="feature-icon">🎯</div>
+          <h3>Simulacros con Puntajes Ponderados</h3>
+          <p>Practica simulacros oficiales de examen configurados según tu área: Biomédicas, Ingenierías y Sociales. El puntaje se calcula usando el peso exacto por pregunta según las reglas universitarias.</p>
+        </div>
+        <!-- Feature 2 -->
+        <div class="feature-card">
+          <div class="feature-icon">🧠</div>
+          <h3>Flashcards de Repetición Espaciada</h3>
+          <p>Memoriza fórmulas matemáticas, fechas de historia y vocabulario técnico. Clasifica las tarjetas por nivel de dificultad (Fácil, Medio, Difícil) para optimizar tus sesiones de repaso automático.</p>
+        </div>
+        <!-- Feature 3 -->
+        <div class="feature-card">
+          <div class="feature-icon">🛡️</div>
+          <h3>Control Total y Datos Propios</h3>
+          <p>Olvídate de logins obligatorios o pagos ocultos. Exporta e importa tus cuestionarios completos en archivos JSON sencillos. Tus bancos de preguntas y progresos te pertenecen al 100%.</p>
+        </div>
+        <!-- Feature 4 -->
+        <div class="feature-card">
+          <div class="feature-icon">📊</div>
+          <h3>Soporte Científico KaTeX</h3>
+          <p>Visualización impecable de expresiones matemáticas, límites, derivadas, raíces y ecuaciones complejas. Renderizado veloz e idéntico a las preguntas impresas oficiales.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Problem vs Solution Section -->
+  <section class="section" id="comparativa">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">ESTUDIA SIN ENGAÑOS</span>
+        <h2>¿Por qué Academia Ugarte es diferente?</h2>
+        <p>La mayoría de plataformas están pensadas para retener tu atención o cobrarte suscripciones periódicas. Nosotros nos enfocamos en que consigas tu ingreso.</p>
+      </div>
+
+      <div class="comparison-grid">
+        <!-- Other platforms card -->
+        <div class="comparison-card others">
+          <h3>
+            <svg viewBox="0 0 24 24" fill="none" stroke="#f43f5e" stroke-width="2.5">
+              <circle cx="12" cy="12" r="10"></circle>
+              <line x1="15" y1="9" x2="9" y2="15"></line>
+              <line x1="9" y1="9" x2="15" y2="15"></line>
+            </svg>
+            <span>Otras Alternativas</span>
+          </h3>
+          <ul class="comparison-list">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="#f43f5e" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"></path></svg>
+              <span>Publicidad intrusiva que corta la concentración entre preguntas.</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="#f43f5e" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"></path></svg>
+              <span>Suscripciones costosas y muros de pago para acceder a simulacros.</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="#f43f5e" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"></path></svg>
+              <span>Cálculo de puntaje plano que no refleja la ponderación de tu carrera.</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="#f43f5e" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"></path></svg>
+              <span>Dependencia 100% de internet; no puedes repasar si viajas o no tienes datos.</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Academia Ugarte card -->
+        <div class="comparison-card ugarte">
+          <span class="ugarte-badge">RECOMENDADO</span>
+          <h3>
+            <svg viewBox="0 0 24 24" fill="none" stroke="#6366f1" stroke-width="2.5">
+              <circle cx="12" cy="12" r="10"></circle>
+              <polyline points="22 4 12 14.01 9 11.01"></polyline>
+            </svg>
+            <span>Academia Ugarte</span>
+          </h3>
+          <ul class="comparison-list">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <strong>100% Gratis y Libre de anuncios molesto. Foco absoluto.</strong>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <strong>Fórmulas dinámicas KaTeX y soporte para gráficos interactivos.</strong>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <strong>Simulacros idénticos a los reales con pesos de áreas UNSA.</strong>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <strong>Offline-First: Funciona localmente importando un simple JSON.</strong>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Flexibilidad / Adaptability Section -->
+  <section class="section" style="background: var(--bg-main);" id="adaptabilidad">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">FLEXIBILIDAD ACADÉMICA</span>
+        <h2>Diseñado para todo tipo de estudiantes.</h2>
+        <p>No importa en qué etapa académica te encuentres; puedes moldear la plataforma a tus objetivos y necesidades de estudio.</p>
+      </div>
+
+      <div class="flexibility-grid">
+        <!-- Card 1 -->
+        <div class="flex-card">
+          <span class="flex-badge postulantes">Postulantes</span>
+          <h3>Ruta Pre-Universitaria</h3>
+          <p>Mide tu nivel académico contra simulacros ponderados de áreas exactas. Mantén registros de preguntas correctas y enfoca tu estudio diario en los temas donde tienes menor puntaje acumulado.</p>
+        </div>
+        <!-- Card 2 -->
+        <div class="flex-card">
+          <span class="flex-badge secundaria">Escolares</span>
+          <h3>Refuerzo de Secundaria</h3>
+          <p>Utiliza la plataforma para repasar los temas de tu colegio, adelantar contenido del temario universitario y crear flashcards personalizadas para memorizar vocabulario, fórmulas y conceptos.</p>
+        </div>
+        <!-- Card 3 -->
+        <div class="flex-card">
+          <span class="flex-badge universitarios">Universitarios</span>
+          <h3>Preparación de Carrera</h3>
+          <p>Sube tus propios cuestionarios y bancos de exámenes en formato JSON. Estudia en la biblioteca, en el transporte o en casa sin necesidad de estar conectado a servidores o redes externas.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Call to Action Banner -->
+  <section class="section">
+    <div class="container">
+      <div class="cta-banner">
+        <div class="cta-banner-content">
+          <h2>Tu futuro universitario te espera.</h2>
+          <p>Únete a cientos de estudiantes que ya organizan sus estudios, repasan con flashcards y aprueban sus simulacros con nosotros. Sin límites, sin suscripciones.</p>
+          <a href="https://mcasaniv.github.io/Academia-Ugarte/" target="_blank" class="btn btn-primary btn-lg" style="background: white; color: #1e1b4b; border: none;" id="cta-bottom-btn">
+            Lanzar App Gratuita
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="logo">
+            <img src="https://i.imgur.com/cXKUutn.png" alt="Logo">
+            <span>Academia Ugarte</span>
+          </a>
+          <p>Plataforma libre para la preparación académica integral de postulantes y estudiantes de todos los niveles.</p>
+        </div>
+        <div class="footer-links-col">
+          <h4>Plataforma</h4>
+          <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#caracteristicas">Características</a></li>
+            <li><a href="#comparativa">Comparativa</a></li>
+            <li><a href="https://mcasaniv.github.io/Academia-Ugarte/" target="_blank">Lanzar Aplicación</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-col">
+          <h4>Guías</h4>
+          <ul>
+            <li><a href="tutoriales.html#inicio">Primeros Pasos</a></li>
+            <li><a href="tutoriales.html#simulacros">Configurar Simulacros</a></li>
+            <li><a href="tutoriales.html#flashcards">Aprender con Flashcards</a></li>
+            <li><a href="tutoriales.html#json">Importar Datos (JSON)</a></li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2026 Academia Ugarte. Todos los derechos reservados.</p>
+        <p>Creado con dedicación para los futuros universitarios.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/main.js"></script>
+</body>
+</html>
